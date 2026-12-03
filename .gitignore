@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+diag.py
+diag2.py

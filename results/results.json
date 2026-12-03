@@ -1,0 +1,144 @@
+{
+  "thresholds": {
+    "tiny": 0.7,
+    "rag": 0.3,
+    "deep": 0.5,
+    "calc": 0.5
+  },
+  "estimator_acc": 0.9155555555555556,
+  "estimator_acc_unseen": 0.9138888888888889,
+  "results": {
+    "Fixed: TINY only": {
+      "n": 450,
+      "acc": 0.18444444444444444,
+      "cost": 11.935555555555556,
+      "ms": 0.004603332231959535,
+      "p95_ms": 0.011299998732283711,
+      "esc_rate": 0.0,
+      "crit_acc": 0.16455696202531644,
+      "by_tier": {
+        "calc": 0,
+        "tiny": 450,
+        "rag": 0,
+        "deep": 0
+      },
+      "by_kind": {
+        "faq": 0.6923076923076923,
+        "single": 0.0,
+        "multi": 0.013986013986013986,
+        "calc": 0.0
+      }
+    },
+    "Fixed: RAG only": {
+      "n": 450,
+      "acc": 0.5133333333333333,
+      "cost": 92.38222222222223,
+      "ms": 0.03444222241847052,
+      "p95_ms": 0.0625999819021672,
+      "esc_rate": 0.0,
+      "crit_acc": 0.569620253164557,
+      "by_tier": {
+        "calc": 0,
+        "tiny": 0,
+        "rag": 450,
+        "deep": 0
+      },
+      "by_kind": {
+        "faq": 1.0,
+        "single": 1.0,
+        "multi": 0.0,
+        "calc": 0.0
+      }
+    },
+    "Fixed: DEEP only": {
+      "n": 450,
+      "acc": 0.8311111111111111,
+      "cost": 131.07555555555555,
+      "ms": 0.04420977836060855,
+      "p95_ms": 0.08659999002702534,
+      "esc_rate": 0.0,
+      "crit_acc": 0.7848101265822784,
+      "by_tier": {
+        "calc": 0,
+        "tiny": 0,
+        "rag": 0,
+        "deep": 450
+      },
+      "by_kind": {
+        "faq": 1.0,
+        "single": 1.0,
+        "multi": 1.0,
+        "calc": 0.0
+      }
+    },
+    "Fixed: FULL STACK (run all)": {
+      "n": 450,
+      "acc": 1.0,
+      "cost": 237.18444444444444,
+      "ms": 0.08590355554285149,
+      "p95_ms": 0.15709997387602925,
+      "esc_rate": 0.0,
+      "crit_acc": 1.0,
+      "by_tier": {
+        "calc": 76,
+        "tiny": 21,
+        "rag": 0,
+        "deep": 353
+      },
+      "by_kind": {
+        "faq": 1.0,
+        "single": 1.0,
+        "multi": 1.0,
+        "calc": 1.0
+      }
+    },
+    "Static cascade (no estimator)": {
+      "n": 450,
+      "acc": 1.0,
+      "cost": 183.26666666666668,
+      "ms": 0.06409244469573928,
+      "p95_ms": 0.15709997387602925,
+      "esc_rate": 0.0,
+      "crit_acc": 1.0,
+      "by_tier": {
+        "calc": 76,
+        "tiny": 30,
+        "rag": 201,
+        "deep": 143
+      },
+      "by_kind": {
+        "faq": 1.0,
+        "single": 1.0,
+        "multi": 1.0,
+        "calc": 1.0
+      }
+    },
+    "NeuroRoute (adaptive)": {
+      "n": 450,
+      "acc": 1.0,
+      "cost": 155.39111111111112,
+      "ms": 0.05200888888888889,
+      "p95_ms": 0.114,
+      "esc_rate": 0.19333333333333333,
+      "crit_acc": 1.0,
+      "by_tier": {
+        "calc": 76,
+        "tiny": 30,
+        "rag": 201,
+        "deep": 143
+      },
+      "by_kind": {
+        "faq": 1.0,
+        "single": 1.0,
+        "multi": 1.0,
+        "calc": 1.0
+      }
+    }
+  },
+  "sizes": {
+    "train": 198,
+    "val": 72,
+    "test": 450,
+    "unseen": 360
+  }
+}
